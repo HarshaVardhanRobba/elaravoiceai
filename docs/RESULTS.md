@@ -74,8 +74,24 @@ Pages captured by the browser tests:
   </tr>
 </table>
 
-Screenshots of the live call and meeting summary are coming soon.
+Screens of the signed-in app, taken from the live site:
 
-<!-- ![Live call](images/call.png) -->
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="images/app-meetings.png"><img src="images/app-meetings.png" alt="Meetings list with name, status and agent filters" /></a><br /><em>Meetings list with name, status and agent filters</em></td>
+    <td align="center" width="50%"><a href="images/app-agents.png"><img src="images/app-agents.png" alt="Agents list" /></a><br /><em>Agents list</em></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="images/app-summary.png"><img src="images/app-summary.png" alt="Meeting summary written after the call" /></a><br /><em>Meeting summary written after the call</em></td>
+    <td align="center" width="50%"><a href="images/app-transcript.png"><img src="images/app-transcript.png" alt="Searchable transcript" /></a><br /><em>Searchable transcript</em></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="images/app-recording.png"><img src="images/app-recording.png" alt="Call recording" /></a><br /><em>Call recording</em></td>
+    <td align="center" width="50%"><a href="images/app-ask-ai.png"><img src="images/app-ask-ai.png" alt="Ask AI chat about the meeting" /></a><br /><em>Ask AI chat about the meeting</em></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="images/app-upgrade.png"><img src="images/app-upgrade.png" alt="Upgrade page (test payments only)" /></a><br /><em>Upgrade page (test payments only)</em></td>
+  </tr>
+</table>
 
-<!-- ![Meeting summary](images/summary.png) -->
+The [demo recording](media/demo.mp4) is one call with a voice agent.

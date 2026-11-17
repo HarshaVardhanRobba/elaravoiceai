@@ -29,9 +29,13 @@
 
 > **In one line:** you create an agent, join a video call where it listens and speaks, and after the call Elara saves the recording and transcript, writes a summary, and lets you chat with the agent about it.
 
-Demo video coming soon. The app is live at [elaravoiceai.onrender.com](https://elaravoiceai.onrender.com). The first page load can be slow ([measured](docs/RESULTS.md)).
+<p align="center">
+  <a href="docs/media/demo.mp4"><img src="docs/images/demo-thumbnail.png" alt="Watch the demo recording" width="640" /></a>
+  <br />
+  <em><a href="docs/media/demo.mp4">Watch the demo</a>: the recording of a call with a voice agent (1 min 52 s, turn sound on)</em>
+</p>
 
-<!-- Demo video: [![Watch the demo](docs/images/demo-thumbnail.png)](https://VIDEO-LINK-HERE) -->
+The app is live at [elaravoiceai.onrender.com](https://elaravoiceai.onrender.com). The first page load can be slow ([measured](docs/RESULTS.md)).
 
 ---
 
@@ -181,39 +185,25 @@ Screenshots taken by the browser tests:
 
 ### App screenshots
 
-Screenshots of the signed-in app are coming soon.
+From the live app.
 
 <table>
   <tr>
-    <td align="center" width="33%"><em>Dashboard with the agent list</em></td>
-    <td align="center" width="33%"><em>Live call with the voice agent</em></td>
-    <td align="center" width="33%"><em>Meeting page with the summary</em></td>
+    <td align="center" width="50%"><a href="docs/images/app-meetings.png"><img src="docs/images/app-meetings.png" alt="Meetings list with name, status and agent filters" /></a><br /><em>Meetings list with name, status and agent filters</em></td>
+    <td align="center" width="50%"><a href="docs/images/app-agents.png"><img src="docs/images/app-agents.png" alt="Agents list" /></a><br /><em>Agents list</em></td>
   </tr>
-</table>
-
-<!--
-<table><tr>
-<td><img src="docs/images/agents.png" alt="Agent list" /></td>
-<td><img src="docs/images/call.png" alt="Live call" /></td>
-<td><img src="docs/images/summary.png" alt="Meeting summary" /></td>
-</tr></table>
--->
-
-<table>
   <tr>
-    <td align="center" width="33%"><em>Searchable transcript</em></td>
-    <td align="center" width="33%"><em>Ask AI chat</em></td>
-    <td align="center" width="33%"><em>Chart of agent join time and reply delay (not measured yet)</em></td>
+    <td align="center" width="50%"><a href="docs/images/app-summary.png"><img src="docs/images/app-summary.png" alt="Meeting summary written after the call" /></a><br /><em>Meeting summary written after the call</em></td>
+    <td align="center" width="50%"><a href="docs/images/app-transcript.png"><img src="docs/images/app-transcript.png" alt="Searchable transcript" /></a><br /><em>Searchable transcript</em></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="docs/images/app-recording.png"><img src="docs/images/app-recording.png" alt="Call recording" /></a><br /><em>Call recording</em></td>
+    <td align="center" width="50%"><a href="docs/images/app-ask-ai.png"><img src="docs/images/app-ask-ai.png" alt="Ask AI chat about the meeting" /></a><br /><em>Ask AI chat about the meeting</em></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="docs/images/app-upgrade.png"><img src="docs/images/app-upgrade.png" alt="Upgrade page (test payments only)" /></a><br /><em>Upgrade page (test payments only)</em></td>
   </tr>
 </table>
-
-<!--
-<table><tr>
-<td><img src="docs/images/transcript.png" alt="Transcript" /></td>
-<td><img src="docs/images/ask-ai.png" alt="Ask AI" /></td>
-<td><img src="docs/images/latency.png" alt="Latency chart" /></td>
-</tr></table>
--->
 
 ---
 
