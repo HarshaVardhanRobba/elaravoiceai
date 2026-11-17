@@ -8,7 +8,9 @@ Setup for the local checks: Windows 11, Node.js 22.15.0, npm 11.19.0, measured o
 
 | Measure | Value | Method |
 |---------|-------|--------|
-| Automated tests | 0 | Searched the repository for test files; `package.json` has no `test` script |
+| Unit tests | 19 passed, 0 skipped, 14.8 s | `npm run test:coverage` |
+| Browser tests | 6 passed, 1 skipped, 1.6 min with the build | `npm run test:e2e` |
+| Line coverage of targeted server code | 47.8% | Same coverage run; see [TESTING.md](TESTING.md) |
 | Type check | passes | `npx tsc --noEmit` |
 | Lint | 32 problems: 3 errors, 29 warnings | `npm run lint` |
 | Production build | succeeds; compile step 29.1 s | `npm run build`, one successful run |

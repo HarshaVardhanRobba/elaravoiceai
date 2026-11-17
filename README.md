@@ -20,7 +20,8 @@
   <img src="https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black" alt="React 18" />
   <img src="https://img.shields.io/badge/Stream-Video_and_Chat-005FFF" alt="Stream Video and Chat" />
   <img src="https://img.shields.io/badge/OpenAI-Realtime-412991" alt="OpenAI Realtime" />
-  <img src="https://img.shields.io/badge/tests-0-lightgrey" alt="0 automated tests" />
+  <a href="https://github.com/HarshaVardhanRobba/Elara---voice-ai/actions/workflows/tests.yml"><img src="https://github.com/HarshaVardhanRobba/Elara---voice-ai/actions/workflows/tests.yml/badge.svg" alt="Test workflow status" /></a>
+  <img src="https://img.shields.io/badge/tests-25_passing-brightgreen" alt="25 passing tests" />
   <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license" />
 </p>
 
@@ -72,7 +73,7 @@ Elara joins three jobs that are often done with separate tools: holding a call, 
 
 | Built | Not yet built |
 |-------|---------------|
-| Create, list, search, rename and delete agents | Automated tests |
+| Create, list, search, rename and delete agents | Automated test of the live voice call |
 | Create, edit and delete meetings | Cancelling a meeting (the status and screen exist, but nothing sets it) |
 | Live video call with a voice agent | Real (non-sandbox) payments |
 | Recording, transcript, summary, Ask AI chat | Transcription in languages other than English |
@@ -287,12 +288,15 @@ The expected answer is `{"status":"warm"}`. More requests are in [docs/API.md](d
 
 ### 5. Run the tests
 
-There are no automated tests yet. These two checks run the same on every OS:
+Same on every OS.
 
 ```bash
-npx tsc --noEmit    # type check, passes
-npm run lint        # code style check, currently reports 3 errors and 29 warnings
+npm test                          # 19 unit tests, no accounts needed
+npx playwright install chromium   # once
+npm run test:e2e                  # 6 browser tests, needs a filled .env
 ```
+
+Details, coverage and the browser report: [docs/TESTING.md](docs/TESTING.md).
 
 Per-system steps, deployment and every setting: [docs/SETUP.md](docs/SETUP.md).
 
@@ -326,6 +330,8 @@ Per-system steps, deployment and every setting: [docs/SETUP.md](docs/SETUP.md).
 │   ├── inngest/                # the summary job
 │   ├── lib/                    # clients for Stream, Polar and sign-in
 │   └── trpc/                   # API setup and access rules
+├── tests/                      # unit and browser tests
+├── .github/workflows/          # runs the tests on GitHub
 ├── scripts/dev-warm.mjs        # starts the dev server and prepares the webhook
 ├── docs/                       # detailed documentation
 ├── drizzle.config.ts           # database tool settings
@@ -343,7 +349,7 @@ Per-system steps, deployment and every setting: [docs/SETUP.md](docs/SETUP.md).
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Diagrams, request flow, design decisions, what did not work |
 | [docs/SETUP.md](docs/SETUP.md) | Setup per OS, deployment, all settings |
 | [docs/API.md](docs/API.md) | Endpoints, request and response shapes, errors, code map |
-| [docs/TESTING.md](docs/TESTING.md) | Current checks and how to run them |
+| [docs/TESTING.md](docs/TESTING.md) | Test results, what each file covers, how to run them |
 
 ## Tech stack
 

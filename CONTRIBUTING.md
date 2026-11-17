@@ -6,19 +6,20 @@ Follow [docs/SETUP.md](docs/SETUP.md).
 
 ## Checks
 
-There are no automated tests yet. Run:
+Run:
 
 ```bash
 npx tsc --noEmit
+npm test
+npm run test:e2e
 npm run lint
-npm run build
 ```
 
 See [docs/TESTING.md](docs/TESTING.md) for the current results and the manual end-to-end check.
 
 ## Before you open a pull request
 
-- [ ] The type check and build pass.
+- [ ] The type check and tests pass.
 - [ ] Your change adds no new lint errors or warnings.
 - [ ] If you touched calls or the webhook, you ran the manual end-to-end check.
 - [ ] New settings are added to `.env.example` and `docs/SETUP.md`.
