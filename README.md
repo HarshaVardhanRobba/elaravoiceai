@@ -159,7 +159,29 @@ None of these have been measured yet, so no speed or cost claim is made. What ha
 
 ## Results and screenshots
 
-Charts and screenshots are coming soon.
+### Test results
+
+![Tests by file: 25 passed, 1 skipped](docs/images/tests-by-file.png)
+
+![Line coverage by file: 47.8% overall](docs/images/coverage-by-file.png)
+
+Coverage means the share of code lines that ran during the tests.
+
+![Playwright report: 6 passed, 1 skipped](docs/images/playwright-report.png)
+
+Screenshots taken by the browser tests:
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="docs/images/test-signup-page.png" alt="Sign-up page" /><br /><em>The landing page leads to sign-up</em></td>
+    <td align="center" width="33%"><img src="docs/images/test-signup-validation.png" alt="Sign-up form showing required-field errors" /><br /><em>An empty form is refused</em></td>
+    <td align="center" width="33%"><img src="docs/images/test-signin-redirect.png" alt="Sign-in page" /><br /><em>A signed-out visitor is sent to sign-in</em></td>
+  </tr>
+</table>
+
+### App screenshots
+
+Screenshots of the signed-in app are coming soon.
 
 <table>
   <tr>
@@ -181,7 +203,7 @@ Charts and screenshots are coming soon.
   <tr>
     <td align="center" width="33%"><em>Searchable transcript</em></td>
     <td align="center" width="33%"><em>Ask AI chat</em></td>
-    <td align="center" width="33%"><em>Chart of agent join time and reply delay</em></td>
+    <td align="center" width="33%"><em>Chart of agent join time and reply delay (not measured yet)</em></td>
   </tr>
 </table>
 

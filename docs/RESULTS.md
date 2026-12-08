@@ -44,7 +44,11 @@ The server logs print the time of each agent connection step, tagged `[agent <me
 
 ## Charts
 
-Charts are coming soon.
+![Tests by file: 25 passed, 1 skipped](images/tests-by-file.png)
+
+![Line coverage by file: 47.8% overall](images/coverage-by-file.png)
+
+Charts of agent join time and reply delay are coming soon.
 
 <!-- ![Agent join time](images/join-time.png) -->
 
@@ -52,7 +56,25 @@ Charts are coming soon.
 
 ## Screenshots
 
-Screenshots are coming soon.
+Playwright report from the browser test run:
+
+![Playwright report: 6 passed, 1 skipped](images/playwright-report.png)
+
+Coverage report from the unit tests, generated on 2026-12-08:
+
+![Coverage report: 47.77% of lines](images/coverage-report.png)
+
+Pages captured by the browser tests:
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="images/test-signup-page.png" alt="Sign-up page" /><br /><em>The landing page leads to sign-up</em></td>
+    <td align="center" width="33%"><img src="images/test-signup-validation.png" alt="Sign-up form showing required-field errors" /><br /><em>An empty form is refused</em></td>
+    <td align="center" width="33%"><img src="images/test-signin-redirect.png" alt="Sign-in page" /><br /><em>A signed-out visitor is sent to sign-in</em></td>
+  </tr>
+</table>
+
+Screenshots of the live call and meeting summary are coming soon.
 
 <!-- ![Live call](images/call.png) -->
 
